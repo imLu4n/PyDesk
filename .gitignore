@@ -1,0 +1,14 @@
+# Build / PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ID local gerado em runtime (cada maquina tem o seu)
+.acesso_remoto_id
